@@ -1,6 +1,6 @@
 # Prazer, me chamo Samuel! 👊😉
 
-Sou desenvolvedor full stack e apaixonado por tecnologia desde os meus 14 anos de idade.
+Atuo como desenvolvedor full stack e apaixonado por tecnologia desde os meus 14 anos de idade.
 
 Tenho sólida experiência em desenvolvimento web. No dia a dia, sigo boas práticas e convenções para escrever código claro e fácil de manter.
 
